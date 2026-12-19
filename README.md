@@ -1,4 +1,4 @@
-### Hi, I'm Fathima 👋
+### Hi, I'm Fathima 
 
 **Senior software engineer building production AI agent systems** in Dubai.
 
